@@ -9,4 +9,4 @@
 - Adhere to your favorite tutorial, and google "*** TUTORIAL_NAME". For me, it's W3School.
 - To learn some skill from scratch, I would suggest get some hands-on trials first, followed by diving into relevant docs / videos (but never expect to gain the full breadth of the skills during the first few stretches). To seek crash-start examples one may google "*** hello world"(e.g."Latex hello world")
 - One may google "*** Cheetsheet" for the reference
- 
+- Build your own "bug list" and revisit it from time to time.
