@@ -5,4 +5,8 @@
 - [HTML Cheetsheet](https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf)
 - [CSS Cheetsheet](https://web.stanford.edu/group/csp/cs21/csscheatsheet.pdf)
 ## Tips 
-- Chrome, Ctrl+U to consult others' webpage source code
+- Chrome, Ctrl+U to consult others' webpage source code (This is not plagarism)
+- Adhere to your favorite tutorial, and google "*** TUTOIAL NAME". For me, it's W3School.
+- To learn some skill from scratch, I would suggest get some hands-on trials first, followed by diving into relevant docs / videos (but never expect to learn the full breadth of the skills during the first few stretches). To seek crash-start examples you may google "*** hello world"(You can try googling "Latex hello world" and see the results)
+- 
+ 
