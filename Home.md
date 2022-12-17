@@ -4,6 +4,7 @@
 - [Javascript tutorial-W3School](https://www.w3schools.com/js/)  
 - [HTML Cheetsheet](https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf)
 - [CSS Cheetsheet](https://web.stanford.edu/group/csp/cs21/csscheatsheet.pdf)
+If someday you would like to switch to github page, I would suggest consulting [this blog](https://jmcglone.com/guides/github-pages/). 
 ## Tips 
 - Chrome, **Ctrl+U** to consult others' webpage source code (This is not plagarism)
 - Adhere to your favorite tutorial, and **google "...... TUTORIAL_NAME"**. For me, it's W3School.
