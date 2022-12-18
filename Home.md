@@ -15,3 +15,4 @@
 - For debugging, I prefer CSDN and Stackoverflow. It's easy to find the expected results on CSDN (as there are a lot of software engineers in China lol). Additionally, most blogs in CSDN are in Chinese and thus easy to read. That said, the qualities of the blogs are quite varied and mistakes are sometimes nowhere out of expectation.  
 Tips: **google "......(error message) CSDN/stakeoverflow"**
 - Often test your code in the progress instead of waiting until the very end (like unit tests in Software Engieering). **If some function is achieved, use git or other version control tool to save your current code.** Imagine when editing a Latex doc something unexpectedly goes wrong, leading to an compilation error. What a hassle it's gonna be without a previous working code version saved.
+- If you're using GitHub online editor, don't exit the current page before you make a commit, otherwise your work will not be saved.
