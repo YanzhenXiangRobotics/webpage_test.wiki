@@ -5,6 +5,7 @@
 - [HTML Cheetsheet](https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf)
 - [CSS Cheetsheet](https://web.stanford.edu/group/csp/cs21/csscheatsheet.pdf)
 - If someday you would like to switch to github page, I would suggest consulting [this blog](https://jmcglone.com/guides/github-pages/) because: 1) **You'll be able to learn GitHub page before spending a lot learning Git & Github** (Personally now I don't think you'll need to know more about Git if you're only taking Git as a tool to build your webpage) 2) The reason why the author chooses GitHub page has been articulated; 3) Learning by doing (This is what's always being stressed in engineering area); 4) Miscellaneous resources in the end.
+- If you've been sick of coding in WordPress editor/GitHub online editor, I'd strongly recommend [VSCode](https://code.visualstudio.com/).
 ## Tips 
 - Chrome, **Ctrl+U** to consult others' webpage source code (This is not plagarism)
 - Adhere to your favorite tutorial, and **google "...... TUTORIAL_NAME"**. For me, it's W3School.
