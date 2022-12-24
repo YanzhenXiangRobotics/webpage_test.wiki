@@ -2,7 +2,7 @@
 - [HTML tutorial-W3School](https://www.w3schools.com/html/)  
 - [CSS tutorial-W3School](https://www.w3schools.com/css/)  
 - [Javascript tutorial-W3School](https://www.w3schools.com/js/)  
-- [HTML Cheetsheet](https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf) (待找更新的，因为这个太老了，2000年的...里面有deprecated的html4语法)
+- [HTML5 Cheetsheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/html5.html) 
 - [CSS Cheetsheet](https://web.stanford.edu/group/csp/cs21/csscheatsheet.pdf)
 - [Markdown Cheetsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - If someday you would like to switch to GitHub Page (the webpage-building tool based on GitHub), I would suggest consulting [this blog](https://jmcglone.com/guides/github-pages/) because: 1) **You'll be able to learn GitHub page before spending a lot learning Git & Github** (Personally now I don't think you'll need to know more about GitHub if you're only taking Git as a tool to build your webpage) 2) The reason why the author chooses GitHub page has been articulated; 3) Learning by doing (This is what's always being stressed in engineering area); 4) Miscellaneous resources in the end.<br>Then（待筛选） [video 1](https://www.youtube.com/watch?v=qZsgPgGdOzQ)最baseline的操作但有点啰嗦, [video 2](https://www.youtube.com/watch?v=g6AJ9qPPoyc)涉及Git本地操作, [video 3](https://www.youtube.com/watch?v=qZsgPgGdOzQ)涉及Jekyll高级操作<br>Then this [Zhihu blog](https://zhuanlan.zhihu.com/p/51240503)<br>Official websites:
