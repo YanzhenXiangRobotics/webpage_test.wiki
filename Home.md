@@ -5,6 +5,7 @@
 - [HTML5 Cheatsheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/html5.html) 
 - [CSS3 Cheatsheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/css3.css)
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (Markdown is another coding language closely related to HTML5. You may skip it for the time being.)
+- [Latex Cheatsheet](https://github.com/wch/latexsheet) (You may have seen this before, or you may have been pretty familiar enough with Latex. I'm not sure whether this will be helpful.)
 - If someday you would like to switch to GitHub Page (the webpage-building tool based on GitHub), I would suggest consulting [this blog](https://jmcglone.com/guides/github-pages/) because: 1) **You'll be able to learn GitHub page before spending a lot learning Git & Github** (Personally now I don't think you'll need to know more about GitHub if you're only taking Git as a tool to build your webpage) 2) The reason why the author chooses GitHub page has been articulated; 3) Learning by doing (This is what's always being stressed in engineering area); 4) Miscellaneous resources in the end.<br>Then（待筛选） [video 1](https://www.youtube.com/watch?v=qZsgPgGdOzQ)最baseline的操作但有点啰嗦, [video 2](https://www.youtube.com/watch?v=g6AJ9qPPoyc)涉及Git本地操作, [video 3](https://www.youtube.com/watch?v=qZsgPgGdOzQ)涉及Jekyll高级操作<br>Then this [Zhihu blog](https://zhuanlan.zhihu.com/p/51240503)<br>Official websites:
     - [GitHub Pages](https://pages.github.com/)
     - [Jekyll](http://jekyllrb.com/)
