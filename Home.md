@@ -8,7 +8,7 @@
     - [GitHub Pages](https://pages.github.com/)
     - [Jekyll](http://jekyllrb.com/)
 - If you've been sick of coding in WordPress editor/GitHub online editor, I'd strongly recommend [VSCode](https://code.visualstudio.com/) for a perfect coding experience. Note that VSCode has built-in support Git support, which brings experience similar to editing on GitHub online editor.
-- If you're interested in GitHub but wondering how its gonna benefit youor academics, you may check [this blog](https://blogs.lse.ac.uk/impactofsocialsciences/2013/06/04/github-for-academics/).
+- If you're interested in GitHub but wondering how its gonna benefit your academics, you may check [this blog](https://blogs.lse.ac.uk/impactofsocialsciences/2013/06/04/github-for-academics/). Believe it or not, you'll not regret learning GitHub if you pursue becoming a professor in Mathmatics someday :)
 - [A "GitHub HelloWorld" PPT](https://docs.google.com/presentation/d/1F7J1QI6XQWQdAgoROWQiMvJ7itoLcmVSu9iY_BkYvtM/edit) made by me.
 ## Tips 
 - Chrome, **Ctrl+U** to consult others' webpage source code (This is not plagarism)
