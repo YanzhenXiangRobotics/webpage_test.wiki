@@ -6,12 +6,13 @@
 - [CSS3 Cheatsheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/css3.css)
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (Markdown is another coding language closely related to HTML5. You may skip it for the time being.)
 - [Latex Cheatsheet](https://github.com/wch/latexsheet) (You may have seen this before, or you may have been pretty familiar enough with Latex. I'm not sure whether this will be helpful.)
+- [GitHub Cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf) (Official Cheatsheet from GitHub Education)
 - If someday you would like to switch to GitHub Page (the webpage-building tool based on GitHub), I would suggest consulting [this blog](https://jmcglone.com/guides/github-pages/) because: 1) **You'll be able to learn GitHub page before spending a lot learning Git & Github** (Personally now I don't think you'll need to know more about GitHub if you're only taking Git as a tool to build your webpage) 2) The reason why the author chooses GitHub page has been articulated; 3) Learning by doing (This is what's always being stressed in engineering area); 4) Miscellaneous resources in the end.<br>Then（待筛选） [video 1](https://www.youtube.com/watch?v=qZsgPgGdOzQ)最baseline的操作但有点啰嗦, [video 2](https://www.youtube.com/watch?v=g6AJ9qPPoyc)涉及Git本地操作, [video 3](https://www.youtube.com/watch?v=qZsgPgGdOzQ)涉及Jekyll高级操作<br>Then this [Zhihu blog](https://zhuanlan.zhihu.com/p/51240503)<br>Official websites:
     - [GitHub Pages](https://pages.github.com/)
     - [Jekyll](http://jekyllrb.com/)
 - If you've been sick of coding in WordPress editor/GitHub online editor, I'd strongly recommend [VSCode](https://code.visualstudio.com/) for a much better coding experience. Note that VSCode has built in support for Git, which brings experience similar to editing on GitHub online editor. To pursue the utmost coding experience, personally I'd like to spend some time learning "VSCode shortcut" first, from resources like [this](https://www.desuvit.com/11-vscode-keyboard-shortcuts-that-will-boost-your-productivity/). The same is true for learning other softwares.
 - If you're interested in GitHub but wondering how its gonna benefit your academics, you may check [this blog](https://blogs.lse.ac.uk/impactofsocialsciences/2013/06/04/github-for-academics/). Believe it or not, you'll not regret learning GitHub if you pursue becoming a professor in Mathmatics someday :&nbsp;)
-- [A "GitHub HelloWorld" PPT](https://docs.google.com/presentation/d/1F7J1QI6XQWQdAgoROWQiMvJ7itoLcmVSu9iY_BkYvtM/edit) made by me.
+- [A "GitHub Hello-World" PPT](https://docs.google.com/presentation/d/1F7J1QI6XQWQdAgoROWQiMvJ7itoLcmVSu9iY_BkYvtM/edit) made by me.
 ## Tips 
 - Chrome, **Ctrl+U** to consult others' webpage source code (This is not plagarism)
 - Adhere to your favorite tutorial, and **google "...... TUTORIAL_NAME"**. For me, it's W3School.
