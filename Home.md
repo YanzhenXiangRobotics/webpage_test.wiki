@@ -4,7 +4,7 @@
 - [Javascript tutorial-W3School](https://www.w3schools.com/js/)  
 - [HTML5 Cheetsheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/html5.html) 
 - [CSS3 Cheetsheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/css3.css)
-- [Markdown Cheetsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [Markdown Cheetsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (Markdown is another coding language closely related to HTML5. You may skip it forthe time being.)
 - If someday you would like to switch to GitHub Page (the webpage-building tool based on GitHub), I would suggest consulting [this blog](https://jmcglone.com/guides/github-pages/) because: 1) **You'll be able to learn GitHub page before spending a lot learning Git & Github** (Personally now I don't think you'll need to know more about GitHub if you're only taking Git as a tool to build your webpage) 2) The reason why the author chooses GitHub page has been articulated; 3) Learning by doing (This is what's always being stressed in engineering area); 4) Miscellaneous resources in the end.<br>Then（待筛选） [video 1](https://www.youtube.com/watch?v=qZsgPgGdOzQ)最baseline的操作但有点啰嗦, [video 2](https://www.youtube.com/watch?v=g6AJ9qPPoyc)涉及Git本地操作, [video 3](https://www.youtube.com/watch?v=qZsgPgGdOzQ)涉及Jekyll高级操作<br>Then this [Zhihu blog](https://zhuanlan.zhihu.com/p/51240503)<br>Official websites:
     - [GitHub Pages](https://pages.github.com/)
     - [Jekyll](http://jekyllrb.com/)
@@ -15,7 +15,7 @@
 - Chrome, **Ctrl+U** to consult others' webpage source code (This is not plagarism)
 - Adhere to your favorite tutorial, and **google "...... TUTORIAL_NAME"**. For me, it's W3School.
 - To learn some skill from scratch, I would suggest get some hands-on trials first, followed by diving into relevant docs / videos (but never expect to gain the full breadth of the skills during the first few trials). To seek crash-start examples one may **google "...... hello world"**(e.g."Latex hello world")
-- One may **google "...... Cheetsheet (github)"** for the reference. (You can check the number of the stars to see how good this Cheetsheet is if it is from GitHub. This is how I found the Cheetsheets recommeded in the "Resources" section.)
+- One may **google "...... Cheetsheet (github)"** for the reference. (You can check the number of the stars to see how good this Cheetsheet is if it is from GitHub. This is how I found the Cheetsheets recommeded in the "Resources" section above.)
 - Build your own "bug list" and revisit it from time to time. I prefer google doc since: 1) Easy to sync across devices; 2) Easy to insert reference links (maybe to the blog I consult when debugging)
 - For debugging, I prefer CSDN and Stackoverflow. It's easy to find the expected results on CSDN (as there are a lot of software engineers in China lol). Additionally, most blogs in CSDN are in Chinese and thus easy to read. That said, the qualities of the blogs are quite varied and mistakes are sometimes nowhere out of expectation.  
 Tips: **google "......(error message) CSDN/stakeoverflow"**
