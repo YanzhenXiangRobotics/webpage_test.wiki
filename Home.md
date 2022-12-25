@@ -5,6 +5,7 @@
 - [Javascript tutorial-W3School](https://www.w3schools.com/js/)  
 - [HTML5 Cheatsheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/html5.html) 
 - [CSS3 Cheatsheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/css3.css)
+- [CSS Reference-W3School](https://www.w3schools.com/cssref/index.php)
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (Markdown is another coding language closely related to HTML. You may skip it first.)
 - [Latex Cheatsheet](https://github.com/wch/latexsheet) (You may have seen this before, or you may have been pretty familiar enough with Latex. I'm not sure whether this will be helpful.)
 - [GitHub Cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf) (Official Cheatsheet from GitHub Education)
