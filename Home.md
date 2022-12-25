@@ -14,6 +14,7 @@
 - If you've been sick of coding in WordPress editor/GitHub online editor, I'd strongly recommend [VSCode](https://code.visualstudio.com/) for a much better coding experience. Note that VSCode is built in the support for Git, which brings experience similar to editing on GitHub online editor. To pursue the utmost coding experience, personally I'd like to spend some time learning "VSCode shortcut" first, from resources like [this](https://www.desuvit.com/11-vscode-keyboard-shortcuts-that-will-boost-your-productivity/). The same is true for learning other softwares.
 - If you're interested in GitHub but wondering how it's gonna benefit your academics, you may check [this blog](https://blogs.lse.ac.uk/impactofsocialsciences/2013/06/04/github-for-academics/). Believe it or not, you'll not regret learning GitHub if you pursue becoming a professor in Mathmatics someday :&nbsp;)
 - [A "GitHub Hello-World" PPT](https://docs.google.com/presentation/d/1F7J1QI6XQWQdAgoROWQiMvJ7itoLcmVSu9iY_BkYvtM/edit) made by me.
+- In era of AI, sometimes chatbots are even more clever than us. e.g. [ChatGPT](https://openai.com/blog/chatgpt/) which has gained unparalleled popularity recently. 
 ## Tips 
 - Chrome, **Ctrl+U** to consult others' webpage source code (This is not plagarism)
 - Adhere to your favorite tutorial, and **google "...... TUTORIAL_NAME"**. For me, it's W3School.
