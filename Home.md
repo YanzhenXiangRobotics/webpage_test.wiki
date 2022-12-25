@@ -12,7 +12,7 @@
     - [GitHub Pages](https://pages.github.com/)
     - [Jekyll](http://jekyllrb.com/)
 - If you've been sick of coding in WordPress editor/GitHub online editor, I'd strongly recommend [VSCode](https://code.visualstudio.com/) for a much better coding experience. Note that VSCode is built in the support for Git, which brings experience similar to editing on GitHub online editor. To pursue the utmost coding experience, personally I'd like to spend some time learning "VSCode shortcut" first, from resources like [this](https://www.desuvit.com/11-vscode-keyboard-shortcuts-that-will-boost-your-productivity/). The same is true for learning other softwares.
-- If you're interested in GitHub but wondering how it's gonna benefit your academics, you may check [this blog](https://blogs.lse.ac.uk/impactofsocialsciences/2013/06/04/github-for-academics/). Believe it or not, you'll not regret learning GitHub if you pursue becoming a professor in Mathmatics someday :&nbsp;)
+- If you're interested in GitHub but wondering how it's gonna benefit your academics, you may check [this blog](https://blogs.lse.ac.uk/impactofsocialsciences/2013/06/04/github-for-academics/).
 - [A "GitHub Hello-World" PPT](https://docs.google.com/presentation/d/1F7J1QI6XQWQdAgoROWQiMvJ7itoLcmVSu9iY_BkYvtM/edit) made by me.
 - In the era of AI, sometimes chatbots are even more clever than us. e.g. [ChatGPT](https://openai.com/blog/chatgpt/) which has gained unparalleled popularity recently. You can ask him various questions ranging from professional to daily life stuff. It's free now(for the time being maybe).
 ![Screenshot 2022-12-25 200043](https://user-images.githubusercontent.com/54230111/209480741-20d312e5-5d23-4b98-98cd-b2579dd26241.png)
