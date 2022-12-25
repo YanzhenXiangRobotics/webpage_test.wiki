@@ -4,6 +4,7 @@
 - [CSS tutorial-W3School](https://www.w3schools.com/css/)  
 - [Javascript tutorial-W3School](https://www.w3schools.com/js/)  
 - [HTML5 Cheatsheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/html5.html) 
+- [HTML Reference-W3School](https://www.w3schools.com/TAGS/default.asp)
 - [CSS3 Cheatsheet](https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/css3.css)
 - [CSS Reference-W3School](https://www.w3schools.com/cssref/index.php)
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (Markdown is another coding language closely related to HTML. You may skip it first.)
