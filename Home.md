@@ -32,3 +32,4 @@ Disclaimer: I'm not pushing you to learn GitHub, just want to show you some funn
 Tips: **google "......(error message) CSDN/stakeoverflow"**
 - Often test your code in the progress instead of waiting until the very end (like unit tests in Software Engieering). **If some function is achieved, use Git or other version control tool to save your current code.** Imagine when editing a Latex doc something unexpectedly goes wrong, leading to an compilation error. What a hassle it's gonna be w/o a previous working code version saved.
 - If you're using GitHub online editor, don't exit the current page before you make a commit, otherwise your work will not be saved.
+- Now you can try ChatGPT instead of Google search, but mistake happens.
